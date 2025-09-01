@@ -1,0 +1,10 @@
+assets/video_files/*mp4
+.DS_Store
+assets/video_files/
+*.mp4
+*.move
+.DS_Store
+assets/video_files/
+*.mp4
+*.mov
+.DS_Store

@@ -1,0 +1,203 @@
+html {
+   margin: 0;
+   background-color: #fcfcfc;
+}
+
+h1 {
+    margin: 1rem 0 0 0;
+    display: flex;
+    justify-content: center;
+    font-family: "Bigelow Rules", serif;
+    font-weight: 400;
+    font-style: normal; 
+    font-size: 12.5rem;
+    color: #FFA77E;
+}
+
+h2 {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 1.25rem;
+}
+
+#project-description {
+    display: flex;
+    justify-content: center;
+    font-family: "Josefin Sans", sans-serif;
+    margin: 3rem 0 1rem 0;
+}
+
+main {
+    display: grid;
+    grid-template-rows: 3;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    margin-top: 5rem;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    margin: 1rem;
+    width: 8rem;
+    height: 2rem;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 600;
+    padding: 0.3rem;
+    border-radius: 0.3rem;
+    background-color: #7EDDFF; 
+    border: none;
+}
+
+button:hover {
+    background-color: #aeeaff; 
+    box-shadow: 1px 1px 1px #00365d;
+    cursor: pointer;
+}
+
+button:active {
+    background-color: #6fc2e0;
+}
+
+#video-player {
+ border: 1px, solid, #202020;
+ border-radius: 1rem;
+ background-color: #202020;
+ box-shadow: 2.5px 2.5px 2.5px #202020d0;
+}
+
+h3 {
+    font-family: "Bigelow Rules", serif;
+    font-weight: 500;
+    font-style: normal; 
+    font-size: 3rem;
+    color: #FFA77E;
+    margin-right: 3rem;
+}
+
+footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#contact {
+    transition: transform 200ms ease-in-out;
+    transform-origin: center; 
+}
+
+#contact:hover {
+    transform: scale(1.5);
+}
+
+a {
+    text-decoration: none;
+}
+
+#mail, #instagram, #x {
+    margin: 2rem 0 2rem 0;
+
+}
+
+#social-handles {
+    margin: 0;
+}
+
+#mail, #instagram img, #x img {
+    transition: transform 200ms ease-in-out;
+    transform-origin: center;
+}
+
+#mail:hover, #instagram img:hover, #x img:hover {
+    transform: scale(1.5);
+    cursor: pointer;
+}
+
+#mail-address {
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 2rem;
+    opacity: 0;
+    transform: scale(1) translateY(-5rem);
+    transition: opacity 100ms ease-in-out, transform 200ms ease-in-out;
+}
+
+#mail:hover + #mail-address {
+    opacity: 1; 
+    transform: scale(1) translateY(0rem);
+}
+
+@media (max-width: 26.5625rem) {
+    h1 {
+        font-size: 4rem;
+        margin: 1rem 0 0 0;
+        display: flex;
+        justify-content: center;
+        font-family: "Bigelow Rules", serif;
+        font-weight: 400;
+        font-style: normal; 
+    }
+
+    h2 {
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        font-family: "Josefin Sans", sans-serif;
+        font-weight: 300;
+        font-size: 0.5rem;
+    }
+
+    #video-player {
+        width: 250px;
+        height: 250px;
+    }
+
+    #project-description {
+        display: flex;
+        justify-content: center;
+        font-family: "Josefin Sans", sans-serif;
+        margin: 3rem 0 1rem 0;
+        font-size: 0.4rem;
+    }
+}
+
+@media (min-width: 26.5625rem) and (max-width: 48rem) {
+    
+    h1 {
+        font-size: 6rem;
+        margin: 1rem 0 0 0;
+        display: flex;
+        justify-content: center;
+        font-family: "Bigelow Rules", serif;
+        font-weight: 400;
+        font-style: normal; 
+    }
+
+    h2 {
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        font-family: "Josefin Sans", sans-serif;
+        font-weight: 300;
+        font-size: 0.75rem;
+    }
+
+    #video-player {
+        width: 350px;
+        height: 350px;
+    }
+
+    #project-description {
+        display: flex;
+        justify-content: center;
+        font-family: "Josefin Sans", sans-serif;
+        margin: 3rem 0 1rem 0;
+        font-size: 0.6rem;
+    }
+}
